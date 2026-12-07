@@ -1,0 +1,8 @@
+{
+  "version": "0.12.3",
+  "notes": "Version de test : la mise à jour automatique fonctionne",
+  "file": "updates/bg-review-0.12.3.asar.gz",
+  "size": 3791774,
+  "sha256": "5c7f8cd785d332541cb89a452f3bca095cde38167ce956e9a2bea891edaa4e24",
+  "electron": "45.2.1"
+}

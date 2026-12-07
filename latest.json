@@ -1,8 +1,0 @@
-{
-  "version": "0.12.1",
-  "notes": "Version de test de la mise à jour automatique (aucun autre changement).",
-  "file": "updates/bg-review-0.12.1-resources.zip",
-  "size": 3811821,
-  "sha256": "deb77439759ba073321fd05da3f0b9ac64e319892382bbfbb2e6e8b5a8e331b2",
-  "electron": "45.2.1"
-}
