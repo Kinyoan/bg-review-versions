@@ -1,8 +1,8 @@
 {
-  "version": "0.13.0",
-  "notes": "Nouveau : le Coach. Chaque achat, vente, montée de taverne, actualisation et gel est comparé aux autres choix possibles, avec une note façon échecs et une précision sur 100.",
-  "file": "updates/bg-review-0.13.0.asar.gz",
-  "size": 3811791,
-  "sha256": "52706764283ba788e7132cb74a0fbbd0204c9a58ad836b7c739ed6650ee35e84",
+  "version": "0.13.1",
+  "notes": "Correctif : une partie ouverte pendant qu'elle se jouait restait figée. Elle se met maintenant à jour, et BG Review relit les logs quand tu reviens sur sa fenêtre. L'analyse attend la fin de la partie pour ne pas ralentir le jeu.",
+  "file": "updates/bg-review-0.13.1.asar.gz",
+  "size": 3812012,
+  "sha256": "182a3cb7aa645b6c6ea64b6629d8cd8a0656fc61e88b1d0462ceb1992d0d682c",
   "electron": "45.2.1"
 }
